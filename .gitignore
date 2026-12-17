@@ -7,3 +7,4 @@ node_modules/
 .opencode/bun.lock*
 .opencode/.gitignore
 logs/tmp/
+.omo/*.bak.*

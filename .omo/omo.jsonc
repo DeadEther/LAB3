@@ -1,0 +1,48 @@
+{
+  "agents": {
+    "sisyphus": {
+      "temperature": 0.1,
+      "permission": {
+        "bash": "deny",
+        "edit": "deny",
+        "task": "allow"
+      },
+      "models": [
+        "opencode/big-pickle",
+        "opencode/deepseek-v4.1-flash-free",
+        "opencode/mimo-v2.6-flash-free"
+      ]
+    },
+    "prometheus": {
+      "models": [
+        "opencode/deepseek-v4.1-flash-free",
+        "opencode/big-pickle"
+      ]
+    },
+    "explore": {
+      "model": "opencode/mimo-v2.6-flash-free"
+    },
+    "librarian": {
+      "model": "opencode/mimo-v2.6-flash-free"
+    },
+    "sisyphus-junior": {
+      "model": "opencode/mimo-v2.6-flash-free"
+    }
+  },
+  "telemetry": {
+    "enabled": false
+  },
+  "[opencode]": {
+    "runtime_fallback": true,
+    "disabled_mcps": [
+      "websearch",
+      "context7",
+      "grep_app"
+    ],
+    "auto_update": false,
+    "hashline_edit": false
+  },
+  "_migrations": [
+    "2026-08-reasoning-unification"
+  ]
+}

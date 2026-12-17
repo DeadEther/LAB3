@@ -1,0 +1,4 @@
+
+> Sisyphus - ultraworker · big-pickle
+
+timestamp=2026-12-17T20:25:55.360Z level=ERROR run=a1428f67 message="stream error" providerID=opencode modelID=big-pickle session.id=ses_d7a513b4cffey51lWRW3xd89dl small=false agent="Sisyphus - ultraworker" mode=primary error.error="AI_APICallError: Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go?utm_source=gateway&utm_medium=refusal&utm_campaign=free-limit"

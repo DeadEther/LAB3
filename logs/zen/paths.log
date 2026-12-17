@@ -1,0 +1,2 @@
+timestamp=2026-12-17T20:26:46.874Z level=INFO run=7df7a5b6 message=evaluated permission=edit pattern=workspace/work/demo/tests/test_layernorm.py action.permission=edit action.pattern=* action.action=deny
+timestamp=2026-12-17T20:26:46.945Z level=INFO run=7df7a5b6 message=evaluated permission=edit pattern=workspace/work/demo/tests/manifest.json action.permission=edit action.pattern=* action.action=deny

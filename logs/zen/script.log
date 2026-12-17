@@ -1,0 +1,5 @@
+
+> test-designer · mimo-v2.6-flash-free
+
+timestamp=2026-12-17T20:25:26.738Z level=ERROR run=ff155ee2 message="stream error" providerID=opencode modelID=mimo-v2.6-flash-free session.id=ses_d7a51af71ffe4vHNuHDkkrFgsD small=false agent=test-designer mode=all error.error="AI_APICallError: Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go?utm_source=gateway&utm_medium=refusal&utm_campaign=free-limit"
+timestamp=2026-12-17T20:25:31.677Z level=ERROR run=ff155ee2 message="stream error" providerID=opencode modelID=mimo-v2.6-flash-free session.id=ses_d7a51af71ffe4vHNuHDkkrFgsD small=true agent=title mode=primary error.error="AI_RetryError: Failed after 3 attempts. Last error: Free usage limit reached. Free models work in OpenCode (https://opencode.ai); subscribe to OpenCode Go to keep going: https://opencode.ai/go?utm_source=gateway&utm_medium=refusal&utm_campaign=free-limit"
