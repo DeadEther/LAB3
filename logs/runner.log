@@ -1,33 +1,35 @@
-Requirement already satisfied: torch==2.8.0 in ./.venv/lib/python3.12/site-packages (from -r requirements.txt (line 1)) (2.8.0+cpu)
-Requirement already satisfied: numpy==2.2.6 in ./.venv/lib/python3.12/site-packages (from -r requirements.txt (line 2)) (2.2.6)
-Requirement already satisfied: triton==3.4.0 in ./.venv/lib/python3.12/site-packages (from -r requirements.txt (line 3)) (3.4.0)
-Requirement already satisfied: pytest==8.4.2 in ./.venv/lib/python3.12/site-packages (from -r requirements.txt (line 4)) (8.4.2)
-Requirement already satisfied: pytest-cov==7.0.0 in ./.venv/lib/python3.12/site-packages (from -r requirements.txt (line 5)) (7.0.0)
-Requirement already satisfied: coverage==7.18.0 in ./.venv/lib/python3.12/site-packages (from -r requirements.txt (line 6)) (7.18.0)
-Requirement already satisfied: filelock in ./.venv/lib/python3.12/site-packages (from torch==2.8.0->-r requirements.txt (line 1)) (4.6.1)
-Requirement already satisfied: typing-extensions>=4.10.0 in ./.venv/lib/python3.12/site-packages (from torch==2.8.0->-r requirements.txt (line 1)) (4.16.0)
-Requirement already satisfied: setuptools in ./.venv/lib/python3.12/site-packages (from torch==2.8.0->-r requirements.txt (line 1)) (78.1.0)
-Requirement already satisfied: sympy>=1.13.3 in ./.venv/lib/python3.12/site-packages (from torch==2.8.0->-r requirements.txt (line 1)) (1.14.0)
-Requirement already satisfied: networkx in ./.venv/lib/python3.12/site-packages (from torch==2.8.0->-r requirements.txt (line 1)) (3.7)
-Requirement already satisfied: jinja2 in ./.venv/lib/python3.12/site-packages (from torch==2.8.0->-r requirements.txt (line 1)) (3.1.6)
-Requirement already satisfied: fsspec in ./.venv/lib/python3.12/site-packages (from torch==2.8.0->-r requirements.txt (line 1)) (2026.9.0)
-Requirement already satisfied: iniconfig>=1 in ./.venv/lib/python3.12/site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (2.3.1)
-Requirement already satisfied: packaging>=20 in ./.venv/lib/python3.12/site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (26.4)
-Requirement already satisfied: pluggy<2,>=1.5 in ./.venv/lib/python3.12/site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (1.7.0)
-Requirement already satisfied: pygments>=2.7.2 in ./.venv/lib/python3.12/site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (2.21.0)
-Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./.venv/lib/python3.12/site-packages (from sympy>=1.13.3->torch==2.8.0->-r requirements.txt (line 1)) (1.3.0)
-Requirement already satisfied: MarkupSafe>=2.0 in ./.venv/lib/python3.12/site-packages (from jinja2->torch==2.8.0->-r requirements.txt (line 1)) (3.0.3)
+Requirement already satisfied: torch==2.8.0 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from -r requirements.txt (line 1)) (2.8.0+cpu)
+Requirement already satisfied: numpy==2.2.6 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from -r requirements.txt (line 2)) (2.2.6)
+Requirement already satisfied: triton==3.4.0 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from -r requirements.txt (line 3)) (3.4.0)
+Requirement already satisfied: pytest==8.4.2 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from -r requirements.txt (line 4)) (8.4.2)
+Requirement already satisfied: pytest-cov==7.0.0 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from -r requirements.txt (line 5)) (7.0.0)
+Requirement already satisfied: coverage==7.18.0 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from -r requirements.txt (line 6)) (7.18.0)
+Requirement already satisfied: filelock in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from torch==2.8.0->-r requirements.txt (line 1)) (4.6.1)
+Requirement already satisfied: typing-extensions>=4.10.0 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from torch==2.8.0->-r requirements.txt (line 1)) (4.16.0)
+Requirement already satisfied: setuptools in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from torch==2.8.0->-r requirements.txt (line 1)) (78.1.0)
+Requirement already satisfied: sympy>=1.13.3 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from torch==2.8.0->-r requirements.txt (line 1)) (1.14.0)
+Requirement already satisfied: networkx in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from torch==2.8.0->-r requirements.txt (line 1)) (3.7)
+Requirement already satisfied: jinja2 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from torch==2.8.0->-r requirements.txt (line 1)) (3.1.6)
+Requirement already satisfied: fsspec in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from torch==2.8.0->-r requirements.txt (line 1)) (2026.9.0)
+Requirement already satisfied: iniconfig>=1 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (2.3.1)
+Requirement already satisfied: packaging>=20 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (26.4)
+Requirement already satisfied: pluggy<2,>=1.5 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (1.7.0)
+Requirement already satisfied: pygments>=2.7.2 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from pytest==8.4.2->-r requirements.txt (line 4)) (2.21.0)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from sympy>=1.13.3->torch==2.8.0->-r requirements.txt (line 1)) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in /workspace/work/lab3/.venv/lib/python3.12/site-packages (from jinja2->torch==2.8.0->-r requirements.txt (line 1)) (3.0.3)
 torch 2.8.0+cpu triton 3.4.0 CUDA False TRITON_INTERPRET 1
 ============================= test session starts ==============================
 platform linux -- Python 3.12.14, pytest-8.4.2, pluggy-1.7.0 -- /workspace/work/lab3/.venv/bin/python
 cachedir: .pytest_cache
-rootdir: /workspace/work/lab3
+rootdir: /workspace/work/scripted
 plugins: cov-7.0.0
-collecting ... collected 16 items
+collecting ... collected 17 items
 
 tests/test_layernorm.py::test_pytorch[1-16] PASSED
 tests/test_layernorm.py::test_pytorch[4-16] PASSED
 tests/test_layernorm.py::test_pytorch[3-17] PASSED
+tests/test_layernorm.py::test_triton[strided-1-127] strided max_abs_error = 2.9802322387695312e-08
+PASSED
 tests/test_layernorm.py::test_triton[random-4-16] random max_abs_error = 2.384185791015625e-07
 PASSED
 tests/test_layernorm.py::test_triton[single-1-16] single max_abs_error = 4.76837158203125e-07
@@ -59,4 +61,4 @@ src/ops/layernorm.py      49      0     14      0   100%
 ------------------------------------------------------------------
 TOTAL                     49      0     14      0   100%
 Coverage XML written to file coverage.xml
-============================== 16 passed in 2.84s ==============================
+============================== 17 passed in 2.90s ==============================

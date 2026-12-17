@@ -26,6 +26,7 @@ def test_pytorch(batch, d, device, tolerance):
 
 
 @pytest.mark.parametrize("kind,batch,d", [
+    ("strided", 1, 127),
     ("random", 4, 16), ("single", 1, 16), ("zeros", 2, 16),
     ("large", 3, 16), ("masked", 3, 17), ("strided", 2, 33),
 ])
