@@ -1,0 +1,61 @@
+{
+  "status": "FAIL",
+  "coverage": 40.82,
+  "threshold": 80.0,
+  "lines": [
+    20,
+    49
+  ],
+  "branches": [
+    0,
+    14
+  ],
+  "uncovered": [
+    "ops/layernorm.py:28",
+    "ops/layernorm.py:29",
+    "ops/layernorm.py:30",
+    "ops/layernorm.py:31",
+    "ops/layernorm.py:32",
+    "ops/layernorm.py:33",
+    "ops/layernorm.py:35",
+    "ops/layernorm.py:36",
+    "ops/layernorm.py:37",
+    "ops/layernorm.py:38",
+    "ops/layernorm.py:39",
+    "ops/layernorm.py:40",
+    "ops/layernorm.py:46",
+    "ops/layernorm.py:47",
+    "ops/layernorm.py:48",
+    "ops/layernorm.py:49",
+    "ops/layernorm.py:50",
+    "ops/layernorm.py:51",
+    "ops/layernorm.py:52",
+    "ops/layernorm.py:53",
+    "ops/layernorm.py:54",
+    "ops/layernorm.py:55",
+    "ops/layernorm.py:56",
+    "ops/layernorm.py:57",
+    "ops/layernorm.py:58",
+    "ops/layernorm.py:59",
+    "ops/layernorm.py:61",
+    "ops/layernorm.py:62",
+    "ops/layernorm.py:64"
+  ],
+  "missing_branches": [
+    "ops/layernorm.py:46->47",
+    "ops/layernorm.py:46->48",
+    "ops/layernorm.py:49->50",
+    "ops/layernorm.py:49->51",
+    "ops/layernorm.py:51->52",
+    "ops/layernorm.py:51->53",
+    "ops/layernorm.py:53->54",
+    "ops/layernorm.py:53->55",
+    "ops/layernorm.py:55->56",
+    "ops/layernorm.py:55->58",
+    "ops/layernorm.py:56->55",
+    "ops/layernorm.py:56->57",
+    "ops/layernorm.py:58->59",
+    "ops/layernorm.py:58->61"
+  ],
+  "recommendation": "Добавить проверки для ops/layernorm.py:28, ops/layernorm.py:29, ops/layernorm.py:30, ops/layernorm.py:31, ops/layernorm.py:32, ops/layernorm.py:33, ops/layernorm.py:35, ops/layernorm.py:36, ops/layernorm.py:37, ops/layernorm.py:38, ops/layernorm.py:39, ops/layernorm.py:40, ops/layernorm.py:46, ops/layernorm.py:47, ops/layernorm.py:48, ops/layernorm.py:49, ops/layernorm.py:50, ops/layernorm.py:51, ops/layernorm.py:52, ops/layernorm.py:53, ops/layernorm.py:54, ops/layernorm.py:55, ops/layernorm.py:56, ops/layernorm.py:57, ops/layernorm.py:58, ops/layernorm.py:59, ops/layernorm.py:61, ops/layernorm.py:62, ops/layernorm.py:64"
+}
