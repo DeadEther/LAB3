@@ -8,3 +8,5 @@ node_modules/
 .opencode/.gitignore
 logs/tmp/
 .omo/*.bak.*
+logs/backup.*/
+.omo/run-continuation/
