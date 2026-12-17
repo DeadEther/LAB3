@@ -1,0 +1,9 @@
+.venv/
+.coverage
+__pycache__/
+.pytest_cache/
+node_modules/
+.opencode/package*.json
+.opencode/bun.lock*
+.opencode/.gitignore
+logs/tmp/
