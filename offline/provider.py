@@ -119,7 +119,9 @@ def respond(req):
         if n==1:
             result=audit(job["threshold"])
             status=choose("Coverage "+str(result["coverage"])+" percent, required minimum "+str(job["threshold"])+" percent. PASS if coverage >= minimum else FAIL.",["PASS","FAIL"])
-            result["status"]=status
+            if status != result["status"]:
+                print("Guard: rejected model verdict",status,"XML requires",result["status"],flush=True)
+            result["model_vote"]=status
             return write("pipeline_result.json",json.dumps(result,indent=2,ensure_ascii=False)+"\n")
         return Path("pipeline_result.json").read_text()
     raise ValueError(role)

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "coverage": 100.0,
+  "threshold": 95,
+  "lines": [
+    49,
+    49
+  ],
+  "branches": [
+    14,
+    14
+  ],
+  "uncovered": [],
+  "missing_branches": [],
+  "recommendation": "",
+  "model_vote": "PASS"
+}

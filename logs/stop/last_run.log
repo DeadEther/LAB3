@@ -1,0 +1,50 @@
+
+tests/test_layernorm.py::test_pytorch[1-16] PASSED
+tests/test_layernorm.py::test_pytorch[4-16] PASSED
+tests/test_layernorm.py::test_pytorch[3-17] PASSED
+tests/test_layernorm.py::test_triton[strided-1-127] strided max_abs_error = 2.9802322387695312e-08
+PASSED
+tests/test_layernorm.py::test_triton[random-4-16] random max_abs_error = 2.384185791015625e-07
+PASSED
+tests/test_layernorm.py::test_triton[single-1-16] single max_abs_error = 4.76837158203125e-07
+PASSED
+tests/test_layernorm.py::test_triton[zeros-2-16] zeros max_abs_error = 0.0
+PASSED
+tests/test_layernorm.py::test_triton[large-3-16] large max_abs_error = 2.384185791015625e-07
+PASSED
+tests/test_layernorm.py::test_triton[masked-3-17] masked max_abs_error = 1.1920928955078125e-07
+PASSED
+tests/test_layernorm.py::test_triton[strided-2-33] strided max_abs_error = 5.960464477539063e-08
+PASSED
+tests/test_layernorm.py::test_invalid_input[rank] PASSED
+tests/test_layernorm.py::test_invalid_input[empty] PASSED
+tests/test_layernorm.py::test_invalid_input[wide] PASSED
+tests/test_layernorm.py::test_invalid_input[weights] PASSED
+tests/test_layernorm.py::test_invalid_input[eps] PASSED
+tests/test_layernorm.py::test_invalid_input[dtype] PASSED
+tests/test_layernorm.py::test_device_guard PASSED
+tests/test_stop.py::test_intentional_failure FAILED
+
+=================================== FAILURES ===================================
+___________________________ test_intentional_failure ___________________________
+
+    def test_intentional_failure():
+>       assert False, "Проверка остановки"
+E       AssertionError: Проверка остановки
+E       assert False
+
+tests/test_stop.py:2: AssertionError
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.14-final-0 _______________
+
+Name                   Stmts   Miss Branch BrPart  Cover   Missing
+------------------------------------------------------------------
+src/__init__.py            0      0      0      0   100%
+src/ops/__init__.py        0      0      0      0   100%
+src/ops/layernorm.py      49      0     14      0   100%
+------------------------------------------------------------------
+TOTAL                     49      0     14      0   100%
+Coverage XML written to file coverage.xml
+=========================== short test summary info ============================
+FAILED tests/test_stop.py::test_intentional_failure - AssertionError: Проверк...
+========================= 1 failed, 17 passed in 3.83s =========================

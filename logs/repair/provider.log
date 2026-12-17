@@ -1,0 +1,93 @@
+title calls 0 tools []
+Qwen3-0.6B Give a title for a LayerNorm test session. => 'LayerNorm tests' tokens 26 5
+127.0.0.1 - - [17/Dec/2026 23:30:28] "POST /v1/chat/completions HTTP/1.1" 200 -
+test-designer calls 0 tools ['edit', 'glob', 'grep', 'read', 'write']
+127.0.0.1 - - [17/Dec/2026 23:30:32] "POST /v1/chat/completions HTTP/1.1" 200 -
+test-designer calls 1 tools ['edit', 'glob', 'grep', 'read', 'write']
+Qwen3-0.6B Write a pytest parameter tuple (kind, batch, d) for an extra LayerNorm t => '("strided", 1, 127)' tokens 774 14
+Controlled experiment: first round without device and input errors
+127.0.0.1 - - [17/Dec/2026 23:30:34] "POST /v1/chat/completions HTTP/1.1" 200 -
+test-designer calls 2 tools ['edit', 'glob', 'grep', 'read', 'write']
+127.0.0.1 - - [17/Dec/2026 23:30:35] "POST /v1/chat/completions HTTP/1.1" 200 -
+test-designer calls 3 tools ['edit', 'glob', 'grep', 'read', 'write']
+127.0.0.1 - - [17/Dec/2026 23:30:35] "POST /v1/chat/completions HTTP/1.1" 200 -
+title calls 0 tools []
+Qwen3-0.6B Give a title for a LayerNorm test session. => 'LayerNorm tests' tokens 26 5
+127.0.0.1 - - [17/Dec/2026 23:30:39] "POST /v1/chat/completions HTTP/1.1" 200 -
+env-engineer calls 0 tools ['edit', 'glob', 'grep', 'read', 'write']
+127.0.0.1 - - [17/Dec/2026 23:30:40] "POST /v1/chat/completions HTTP/1.1" 200 -
+env-engineer calls 1 tools ['edit', 'glob', 'grep', 'read', 'write']
+Qwen3-0.6B Select the core numerical framework from the imports: {"files":["tests/t => 'torch' tokens 72 2
+127.0.0.1 - - [17/Dec/2026 23:30:40] "POST /v1/chat/completions HTTP/1.1" 200 -
+env-engineer calls 2 tools ['edit', 'glob', 'grep', 'read', 'write']
+Qwen3-0.6B Select official PyTorch image matching torch 2.8.0 for CUDA inference wi => 'runtime' tokens 45 3
+127.0.0.1 - - [17/Dec/2026 23:30:41] "POST /v1/chat/completions HTTP/1.1" 200 -
+env-engineer calls 3 tools ['edit', 'glob', 'grep', 'read', 'write']
+127.0.0.1 - - [17/Dec/2026 23:30:41] "POST /v1/chat/completions HTTP/1.1" 200 -
+title calls 0 tools []
+Qwen3-0.6B Give a title for a LayerNorm test session. => 'LayerNorm tests' tokens 26 5
+127.0.0.1 - - [17/Dec/2026 23:30:45] "POST /v1/chat/completions HTTP/1.1" 200 -
+test-runner calls 0 tools ['bash', 'glob', 'grep', 'read']
+127.0.0.1 - - [17/Dec/2026 23:30:45] "POST /v1/chat/completions HTTP/1.1" 200 -
+test-runner calls 1 tools ['bash', 'glob', 'grep', 'read']
+Qwen3-0.6B The following requirements are ready. Choose bash run_tests.sh to run th => 'bash run_tests.sh' tokens 97 5
+127.0.0.1 - - [17/Dec/2026 23:30:46] "POST /v1/chat/completions HTTP/1.1" 200 -
+test-runner calls 2 tools ['bash', 'glob', 'grep', 'read']
+127.0.0.1 - - [17/Dec/2026 23:30:54] "POST /v1/chat/completions HTTP/1.1" 200 -
+title calls 0 tools []
+Qwen3-0.6B Give a title for a LayerNorm test session. => 'LayerNorm tests' tokens 26 5
+127.0.0.1 - - [17/Dec/2026 23:30:57] "POST /v1/chat/completions HTTP/1.1" 200 -
+coverage-auditor calls 0 tools ['edit', 'glob', 'grep', 'read', 'write']
+127.0.0.1 - - [17/Dec/2026 23:30:58] "POST /v1/chat/completions HTTP/1.1" 200 -
+coverage-auditor calls 1 tools ['edit', 'glob', 'grep', 'read', 'write']
+Qwen3-0.6B Coverage 87.76 percent, required minimum 95 percent. PASS if coverage >= => 'PASS' tokens 45 2
+Guard: rejected model verdict PASS XML requires FAIL
+127.0.0.1 - - [17/Dec/2026 23:30:58] "POST /v1/chat/completions HTTP/1.1" 200 -
+coverage-auditor calls 2 tools ['edit', 'glob', 'grep', 'read', 'write']
+127.0.0.1 - - [17/Dec/2026 23:30:58] "POST /v1/chat/completions HTTP/1.1" 200 -
+title calls 0 tools []
+Qwen3-0.6B Give a title for a LayerNorm test session. => 'LayerNorm tests' tokens 26 5
+127.0.0.1 - - [17/Dec/2026 23:31:02] "POST /v1/chat/completions HTTP/1.1" 200 -
+test-designer calls 0 tools ['edit', 'glob', 'grep', 'read', 'write']
+127.0.0.1 - - [17/Dec/2026 23:31:03] "POST /v1/chat/completions HTTP/1.1" 200 -
+test-designer calls 1 tools ['edit', 'glob', 'grep', 'read', 'write']
+Feedback: FAIL 87.76
+Qwen3-0.6B Write a pytest parameter tuple (kind, batch, d) for an extra LayerNorm t => '("strided", 1, 127)' tokens 841 14
+127.0.0.1 - - [17/Dec/2026 23:31:05] "POST /v1/chat/completions HTTP/1.1" 200 -
+test-designer calls 2 tools ['edit', 'glob', 'grep', 'read', 'write']
+127.0.0.1 - - [17/Dec/2026 23:31:05] "POST /v1/chat/completions HTTP/1.1" 200 -
+test-designer calls 3 tools ['edit', 'glob', 'grep', 'read', 'write']
+127.0.0.1 - - [17/Dec/2026 23:31:05] "POST /v1/chat/completions HTTP/1.1" 200 -
+title calls 0 tools []
+Qwen3-0.6B Give a title for a LayerNorm test session. => 'LayerNorm tests' tokens 26 5
+127.0.0.1 - - [17/Dec/2026 23:31:09] "POST /v1/chat/completions HTTP/1.1" 200 -
+env-engineer calls 0 tools ['edit', 'glob', 'grep', 'read', 'write']
+127.0.0.1 - - [17/Dec/2026 23:31:10] "POST /v1/chat/completions HTTP/1.1" 200 -
+env-engineer calls 1 tools ['edit', 'glob', 'grep', 'read', 'write']
+Qwen3-0.6B Select the core numerical framework from the imports: {"files":["tests/t => 'torch' tokens 72 2
+127.0.0.1 - - [17/Dec/2026 23:31:10] "POST /v1/chat/completions HTTP/1.1" 200 -
+env-engineer calls 2 tools ['edit', 'glob', 'grep', 'read', 'write']
+Qwen3-0.6B Select official PyTorch image matching torch 2.8.0 for CUDA inference wi => 'runtime' tokens 45 3
+127.0.0.1 - - [17/Dec/2026 23:31:11] "POST /v1/chat/completions HTTP/1.1" 200 -
+env-engineer calls 3 tools ['edit', 'glob', 'grep', 'read', 'write']
+127.0.0.1 - - [17/Dec/2026 23:31:11] "POST /v1/chat/completions HTTP/1.1" 200 -
+title calls 0 tools []
+Qwen3-0.6B Give a title for a LayerNorm test session. => 'LayerNorm tests' tokens 26 5
+127.0.0.1 - - [17/Dec/2026 23:31:15] "POST /v1/chat/completions HTTP/1.1" 200 -
+test-runner calls 0 tools ['bash', 'glob', 'grep', 'read']
+127.0.0.1 - - [17/Dec/2026 23:31:16] "POST /v1/chat/completions HTTP/1.1" 200 -
+test-runner calls 1 tools ['bash', 'glob', 'grep', 'read']
+Qwen3-0.6B The following requirements are ready. Choose bash run_tests.sh to run th => 'bash run_tests.sh' tokens 97 5
+127.0.0.1 - - [17/Dec/2026 23:31:16] "POST /v1/chat/completions HTTP/1.1" 200 -
+test-runner calls 2 tools ['bash', 'glob', 'grep', 'read']
+127.0.0.1 - - [17/Dec/2026 23:31:23] "POST /v1/chat/completions HTTP/1.1" 200 -
+title calls 0 tools []
+Qwen3-0.6B Give a title for a LayerNorm test session. => 'LayerNorm tests' tokens 26 5
+127.0.0.1 - - [17/Dec/2026 23:31:27] "POST /v1/chat/completions HTTP/1.1" 200 -
+coverage-auditor calls 0 tools ['edit', 'glob', 'grep', 'read', 'write']
+127.0.0.1 - - [17/Dec/2026 23:31:28] "POST /v1/chat/completions HTTP/1.1" 200 -
+coverage-auditor calls 1 tools ['edit', 'glob', 'grep', 'read', 'write']
+Qwen3-0.6B Coverage 100.0 percent, required minimum 95 percent. PASS if coverage >= => 'PASS' tokens 45 2
+127.0.0.1 - - [17/Dec/2026 23:31:29] "POST /v1/chat/completions HTTP/1.1" 200 -
+coverage-auditor calls 2 tools ['edit', 'glob', 'grep', 'read', 'write']
+127.0.0.1 - - [17/Dec/2026 23:31:29] "POST /v1/chat/completions HTTP/1.1" 200 -
