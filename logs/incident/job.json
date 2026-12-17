@@ -1,0 +1,1 @@
+{"operator":"src/ops/layernorm.py","threshold":95,"max_iterations":2,"stages":["test-designer","env-engineer","test-runner","coverage-auditor"]}

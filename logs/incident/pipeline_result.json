@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "coverage": 87.76,
+  "threshold": 95,
+  "lines": [
+    43,
+    49
+  ],
+  "branches": [
+    8,
+    14
+  ],
+  "uncovered": [
+    "ops/layernorm.py:47",
+    "ops/layernorm.py:50",
+    "ops/layernorm.py:52",
+    "ops/layernorm.py:54",
+    "ops/layernorm.py:57",
+    "ops/layernorm.py:59"
+  ],
+  "missing_branches": [
+    "ops/layernorm.py:46->47",
+    "ops/layernorm.py:49->50",
+    "ops/layernorm.py:51->52",
+    "ops/layernorm.py:53->54",
+    "ops/layernorm.py:56->57",
+    "ops/layernorm.py:58->59"
+  ],
+  "recommendation": "Добавить проверки для ops/layernorm.py:47, ops/layernorm.py:50, ops/layernorm.py:52, ops/layernorm.py:54, ops/layernorm.py:57, ops/layernorm.py:59"
+}

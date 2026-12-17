@@ -85,8 +85,8 @@ def respond(req):
                       r''' "(\"" ("masked" | "random" | "strided") "\", " [1-9] ", " ("31" | "65" | "127" | "129") ")" ''')
             template=Path("templates/test_layernorm.py").read_text()
             if os.getenv("DEMO_FAIL")=="1" and not feedback.exists():
-                print("Controlled experiment: PyTorch-only first round",flush=True)
-                template=template.split('@pytest.mark.parametrize("kind')[0]
+                print("Controlled experiment: first round without device and input errors",flush=True)
+                template=template.split('@pytest.mark.parametrize("problem')[0] + "\n\ndef test_default_eps():\n    assert LayerNorm(16).eps == 1e-5\n"
             return write("tests/test_layernorm.py",template.replace('    ("random", 4, 16)',"    "+extra+',\n    ("random", 4, 16)'))
         if n==2:
             return write("tests/manifest.json",Path("templates/manifest.json").read_text())
