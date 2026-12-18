@@ -10,3 +10,6 @@ logs/tmp/
 .omo/*.bak.*
 logs/backup.*/
 .omo/run-continuation/
+
+.lab3/
+runs/
