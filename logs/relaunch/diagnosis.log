@@ -1,0 +1,1 @@
+timestamp=2026-12-18T17:36:20.037Z level=ERROR run=31ca7830 message=failed ref=err_5cff12a9 error="ProviderModelNotFoundError: Model not found: opencode/big-pickle. Did you mean: big-pickle?"

@@ -1,0 +1,10 @@
+$ bash pipeline.sh interactive
+Iteration 1, interactive
+Error: {
+  "name": "UnknownError",
+  "data": {
+    "message": "Unexpected server error. Check server logs for details.",
+    "ref": "err_1bfe3503"
+  }
+}
+exit code = 1
