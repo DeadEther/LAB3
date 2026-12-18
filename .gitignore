@@ -13,3 +13,15 @@ logs/backup.*/
 
 .lab3/
 runs/
+
+# Локальные результаты и настройки
+/coverage.xml
+/pipeline_result.json
+/logs/*.log
+/logs/*.json
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+*.pyc
